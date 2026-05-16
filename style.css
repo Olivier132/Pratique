@@ -1,0 +1,158 @@
+/* --- Variables --- */
+:root {
+    --rouge-titre: #c0392b;
+    --bleu-sombre: #2c3e50;
+    --fond-clair: #f9f9f9;
+}
+
+body { 
+    font-family: 'Segoe UI', Arial, sans-serif; 
+    padding: 10px; 
+    background-color: #f0f0f0; 
+    margin: 0;
+}
+
+main { 
+    max-width: 900px; 
+    margin: 20px auto; 
+    background: white; 
+    border: 1px solid #ccc; 
+    padding: 20px; 
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+
+/* --- Header RESPONSIVE --- */
+header { 
+    display: flex; 
+    flex-wrap: wrap; 
+    justify-content: space-between; 
+    align-items: center; 
+    border-bottom: 3px solid var(--rouge-titre); 
+    padding-bottom: 15px;
+    gap: 15px;
+}
+
+/* LE PLUS GRAND TITRE */
+h1 { 
+    color: var(--bleu-sombre); 
+    font-size: 2.5em; 
+    text-transform: uppercase;
+    text-align: center;
+    flex: 1;
+    min-width: 280px;
+    margin: 0;
+    letter-spacing: 1px;
+    text-shadow: 1px 1px 2px rgba(0,0,0,0.1);
+}
+
+.logo-box img { 
+    height: 90px; 
+    width: auto;
+}
+
+/* --- Nom d'utilisateur --- */
+#nom-utilisateur {
+    text-align: center;
+    margin: 25px 0;
+}
+
+#nom-utilisateur a {
+    text-decoration: none;
+    color: var(--rouge-titre);
+    font-size: 1.8em;
+    font-weight: bold;
+}
+
+/* --- Sections --- */
+.titre-rouge {
+    color: var(--rouge-titre);
+    border-bottom: 2px solid #eee;
+    text-transform: uppercase;
+    margin-top: 25px;
+}
+
+.infos-liste { 
+    list-style: none; 
+    padding: 0; 
+    line-height: 2; 
+}
+.pointilles { 
+    margin-left: 5px; 
+    color: #333; 
+    font-weight: normal; }
+
+/* --- Photo --- */
+.photo-zone {
+    text-align: center; 
+    margin: 30px 0; 
+}
+.cadre-photo {
+    border: 3px solid var(--rouge-titre);
+    display: inline-block;
+    width: 250px; 
+    height: 300px;
+    overflow: hidden;
+}
+.cadre-photo img { 
+    width: 100%; 
+    height: 100%; 
+    object-fit: cover; 
+}
+
+/* --- Description --- */
+#p6 {
+    text-align: justify; 
+    line-height: 1.8; 
+    padding: 0 10px; 
+    color: #444; 
+}
+
+/* --- TABLEAU (Pointillés restaurés) --- */
+.tableau-final { 
+    width: 100%; 
+    border-collapse: collapse; 
+    margin-top: 15px;
+    min-width: 500px;
+}
+
+.tableau-final td, .tableau-final th { 
+    border: 1px solid black; 
+    padding: 12px; 
+    text-align: center; 
+}
+
+th { 
+    background-color: var(--fond-clair); 
+    color: var(--bleu-sombre); 
+}
+
+/* Styles spécifiques des pointillés */
+.sep-horiz-pointilles { 
+    border-bottom: 2px dashed black !important; 
+}
+
+.sep-vert-pointilles { 
+    border-right: 2px dashed black !important; 
+}
+
+.oblique { height: 80px; }
+.oblique div {
+    transform: rotate(-45deg);
+    display: inline-block;
+    font-weight: bold;
+    color: var(--rouge-titre);
+}
+
+/* --- MEDIA QUERIES --- */
+@media (max-width: 768px) {
+    header {
+        flex-direction: column; 
+    }
+    h1 { 
+        font-size: 1.8em; 
+        order: -1; 
+    }
+    .logo-box img { 
+        height: 70px; 
+    }
+}
